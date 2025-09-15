@@ -6,6 +6,19 @@ With the advent of Agents for Everything, Microsoft has enabled a generative AI 
 
 The Racing Agent is an Agent created with Copilot Studio and published to Microsoft Teams. It uses the Conversational Boosting Topic that calls an Agent Flow. This Flow uses an HTTP Connector to call the Genie API. The Genie API will interpret the Utterance from the caller, construct the appropriate query, and return the results in a structured JSON string. The string will be parsed in the Copilot Agent leveraging an AI Prompt and then reflected back to the user in Microsoft Teams.
 
+## License and Azure requirements
+End-user requirements
+- Microsoft 365 Teams license
+- Microsoft 365 Copilot license
+-      OR
+- For those users that do NOT have an M365 Copilot license, the agent will be  Copilot Studio message packs OR Pay-As-You with an Azure Subscription
+
+Maker Requirements
+- Copilot Studio USL
+- Acess to an Azure subscription
+- Azure roles to manage Azure Databricks
+- Azure roles to create an Azure app registration
+  
 ## Prepare for Installation
 
 1. If you don’t have a working Databricks repository in Azure, create one.
