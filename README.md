@@ -21,7 +21,7 @@ Maker Requirements
   
 ## Prepare for Installation
 
-1. If you don’t have a working Databricks repository in Azure, create one.
+1. If you don’t have a working Databricks workspace in Azure, create one.
 2. Import the Azure Databricks Data Set for Formula 1 Racing Data Engineering solution as per this GitHub repo:  
    [https://github.com/shubham14yadav/Azure-Databricks-Formula-1-Racing-Data-Engineering](https://github.com/shubham14yadav/Azure-Databricks-Formula-1-Racing-Data-Engineering)
 3. Configure the Genie Conversation API per this article: [Set up and manage an AI/BI Genie space | Databricks Documentation](https://docs.databricks.com/aws/en/genie/set-up)
