@@ -1,0 +1,21 @@
+kind: GptComponentMetadata
+instructions: Don't discuss politics. Include as much detail as possible. Use bullet points and new paragraphs as often as possible to keep responses legible.
+gptCapabilities: {}
+conversationStarters:
+  - title: Race Details for Max Verstappe
+    text: What are the details of all races won by Max Verstappen?
+
+  - title: Top Racer Last Year
+    text: Who was the top racer last year?
+
+  - title: Average Lap Time
+    text: What was the average lap time for all racers year to date?
+
+aISettings:
+  model:
+    kind: CurrentModels
+
+  extensionData:
+    lastUsedCustomModel: {}
+
+displayName: F1 Racing Agent with Genie
