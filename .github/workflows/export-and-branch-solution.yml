@@ -25,7 +25,7 @@ on:
        default: solutions/
 env:
 #edit your values here
-  ENVIRONMENT_URL: 'https://org588f89b6.crm.dynamics.com'
+  ENVIRONMENT_URL: 'https://org9f2ce65d.crm.dynamics.com'
   CLIENT_ID: 'b31526dd-2daf-447c-872f-875c76aa6c83'
   TENANT_ID: '9a434241-4e3f-484e-80e6-fe544f4e8aca'
 permissions:
